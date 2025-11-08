@@ -36,7 +36,7 @@ namespace screenblack
                 this.Height = Screen.PrimaryScreen.WorkingArea.Height;
 
                 // عرض فرم تا انتهای صفحه باشد
-                this.Width = Screen.PrimaryScreen.WorkingArea.Width - this.Left;
+                this.Width = Screen.PrimaryScreen.WorkingArea.Width ;
 
                 lastMousePos = currentMousePos; // به‌روزرسانی موقعیت موس
             }
@@ -46,6 +46,7 @@ namespace screenblack
         private void Form2_Load(object sender, EventArgs e)
         {
             lastMousePos = Cursor.Position; // ذخیره موقعیت اولیه موس
+            this.TopMost = true;
 
         }
     }
